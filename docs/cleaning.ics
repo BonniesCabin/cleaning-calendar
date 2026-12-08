@@ -993,225 +993,6 @@ UID:checkout-house-2-2027-03-08-Airbnb@cleaning-sync
 CATEGORIES:Needle peak
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Horace greeley (Vrbo) - Reserved - Khristine (06/07/2025 - 06/13/2
- 025)
-DTSTART;VALUE=DATE:20250607
-DTEND;VALUE=DATE:20250613
-UID:stay-house-3-2025-06-07-Vrbo@cleaning-sync
-CATEGORIES:Horace greeley
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Horace greeley - CHECK-IN 3:00 PM (Vrbo)
-DTSTART;TZID=America/Los_Angeles:20250607T150000
-DTEND;TZID=America/Los_Angeles:20250607T160000
-UID:checkin-house-3-2025-06-07-Vrbo@cleaning-sync
-CATEGORIES:Horace greeley
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Horace greeley - CHECKOUT 11:00 AM / Cleaning (Vrbo)
-DTSTART;TZID=America/Los_Angeles:20250613T110000
-DTEND;TZID=America/Los_Angeles:20250613T120000
-UID:checkout-house-3-2025-06-13-Vrbo@cleaning-sync
-CATEGORIES:Horace greeley
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Horace greeley (Vrbo) - Reserved - Jason (06/19/2025 - 06/22/2025)
-DTSTART;VALUE=DATE:20250619
-DTEND;VALUE=DATE:20250622
-UID:stay-house-3-2025-06-19-Vrbo@cleaning-sync
-CATEGORIES:Horace greeley
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Horace greeley - CHECK-IN 3:00 PM (Vrbo)
-DTSTART;TZID=America/Los_Angeles:20250619T150000
-DTEND;TZID=America/Los_Angeles:20250619T160000
-UID:checkin-house-3-2025-06-19-Vrbo@cleaning-sync
-CATEGORIES:Horace greeley
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Horace greeley - CHECKOUT 11:00 AM / Cleaning (Vrbo)
-DTSTART;TZID=America/Los_Angeles:20250622T110000
-DTEND;TZID=America/Los_Angeles:20250622T120000
-UID:checkout-house-3-2025-06-22-Vrbo@cleaning-sync
-CATEGORIES:Horace greeley
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Horace greeley (Vrbo) - Reserved - Cynthia (06/23/2025 - 07/01/202
- 5)
-DTSTART;VALUE=DATE:20250623
-DTEND;VALUE=DATE:20250701
-UID:stay-house-3-2025-06-23-Vrbo@cleaning-sync
-CATEGORIES:Horace greeley
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Horace greeley - CHECK-IN 3:00 PM (Vrbo)
-DTSTART;TZID=America/Los_Angeles:20250623T150000
-DTEND;TZID=America/Los_Angeles:20250623T160000
-UID:checkin-house-3-2025-06-23-Vrbo@cleaning-sync
-CATEGORIES:Horace greeley
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Horace greeley - CHECKOUT 11:00 AM / Cleaning (Vrbo)
-DTSTART;TZID=America/Los_Angeles:20250701T110000
-DTEND;TZID=America/Los_Angeles:20250701T120000
-UID:checkout-house-3-2025-07-01-Vrbo@cleaning-sync
-CATEGORIES:Horace greeley
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Horace greeley (Vrbo) - Reserved - Anthony (07/06/2025 - 07/10/202
- 5)
-DTSTART;VALUE=DATE:20250706
-DTEND;VALUE=DATE:20250710
-UID:stay-house-3-2025-07-06-Vrbo@cleaning-sync
-CATEGORIES:Horace greeley
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Horace greeley - CHECK-IN 3:00 PM (Vrbo)
-DTSTART;TZID=America/Los_Angeles:20250706T150000
-DTEND;TZID=America/Los_Angeles:20250706T160000
-UID:checkin-house-3-2025-07-06-Vrbo@cleaning-sync
-CATEGORIES:Horace greeley
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Horace greeley - CHECKOUT 11:00 AM / Cleaning (Vrbo) -- BACK-TO-BA
- CK\, next guest 3:00 PM
-DTSTART;TZID=America/Los_Angeles:20250710T110000
-DTEND;TZID=America/Los_Angeles:20250710T120000
-UID:checkout-house-3-2025-07-10-Vrbo@cleaning-sync
-CATEGORIES:Horace greeley
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Horace greeley (Vrbo) - Reserved - Jonathan (07/10/2025 - 07/13/20
- 25)
-DTSTART;VALUE=DATE:20250710
-DTEND;VALUE=DATE:20250713
-UID:stay-house-3-2025-07-10-Vrbo@cleaning-sync
-CATEGORIES:Horace greeley
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Horace greeley - CHECK-IN 3:00 PM (Vrbo)
-DTSTART;TZID=America/Los_Angeles:20250710T150000
-DTEND;TZID=America/Los_Angeles:20250710T160000
-UID:checkin-house-3-2025-07-10-Vrbo@cleaning-sync
-CATEGORIES:Horace greeley
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Horace greeley - CHECKOUT 11:00 AM / Cleaning (Vrbo)
-DTSTART;TZID=America/Los_Angeles:20250713T110000
-DTEND;TZID=America/Los_Angeles:20250713T120000
-UID:checkout-house-3-2025-07-13-Vrbo@cleaning-sync
-CATEGORIES:Horace greeley
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Horace greeley (Vrbo) - Reserved - imz (07/18/2025 - 07/20/2025)
-DTSTART;VALUE=DATE:20250718
-DTEND;VALUE=DATE:20250720
-UID:stay-house-3-2025-07-18-Vrbo@cleaning-sync
-CATEGORIES:Horace greeley
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Horace greeley - CHECK-IN 3:00 PM (Vrbo)
-DTSTART;TZID=America/Los_Angeles:20250718T150000
-DTEND;TZID=America/Los_Angeles:20250718T160000
-UID:checkin-house-3-2025-07-18-Vrbo@cleaning-sync
-CATEGORIES:Horace greeley
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Horace greeley - CHECKOUT 11:00 AM / Cleaning (Vrbo) -- BACK-TO-BA
- CK\, next guest 3:00 PM
-DTSTART;TZID=America/Los_Angeles:20250720T110000
-DTEND;TZID=America/Los_Angeles:20250720T120000
-UID:checkout-house-3-2025-07-20-Vrbo@cleaning-sync
-CATEGORIES:Horace greeley
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Horace greeley (Vrbo) - Reserved - Gretchen (07/20/2025 - 07/24/20
- 25)
-DTSTART;VALUE=DATE:20250720
-DTEND;VALUE=DATE:20250724
-UID:stay-house-3-2025-07-20-Vrbo@cleaning-sync
-CATEGORIES:Horace greeley
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Horace greeley - CHECK-IN 3:00 PM (Vrbo)
-DTSTART;TZID=America/Los_Angeles:20250720T150000
-DTEND;TZID=America/Los_Angeles:20250720T160000
-UID:checkin-house-3-2025-07-20-Vrbo@cleaning-sync
-CATEGORIES:Horace greeley
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Horace greeley - CHECKOUT 11:00 AM / Cleaning (Vrbo)
-DTSTART;TZID=America/Los_Angeles:20250724T110000
-DTEND;TZID=America/Los_Angeles:20250724T120000
-UID:checkout-house-3-2025-07-24-Vrbo@cleaning-sync
-CATEGORIES:Horace greeley
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Horace greeley (Vrbo) - Reserved - Joseph (07/25/2025 - 07/30/2025
- )
-DTSTART;VALUE=DATE:20250725
-DTEND;VALUE=DATE:20250730
-UID:stay-house-3-2025-07-25-Vrbo@cleaning-sync
-CATEGORIES:Horace greeley
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Horace greeley - CHECK-IN 3:00 PM (Vrbo)
-DTSTART;TZID=America/Los_Angeles:20250725T150000
-DTEND;TZID=America/Los_Angeles:20250725T160000
-UID:checkin-house-3-2025-07-25-Vrbo@cleaning-sync
-CATEGORIES:Horace greeley
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Horace greeley - CHECKOUT 11:00 AM / Cleaning (Vrbo)
-DTSTART;TZID=America/Los_Angeles:20250730T110000
-DTEND;TZID=America/Los_Angeles:20250730T120000
-UID:checkout-house-3-2025-07-30-Vrbo@cleaning-sync
-CATEGORIES:Horace greeley
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Horace greeley (Vrbo) - Reserved - Jacob w (09/05/2025 - 09/07/202
- 5)
-DTSTART;VALUE=DATE:20250905
-DTEND;VALUE=DATE:20250907
-UID:stay-house-3-2025-09-05-Vrbo@cleaning-sync
-CATEGORIES:Horace greeley
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Horace greeley - CHECK-IN 3:00 PM (Vrbo)
-DTSTART;TZID=America/Los_Angeles:20250905T150000
-DTEND;TZID=America/Los_Angeles:20250905T160000
-UID:checkin-house-3-2025-09-05-Vrbo@cleaning-sync
-CATEGORIES:Horace greeley
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Horace greeley - CHECKOUT 11:00 AM / Cleaning (Vrbo)
-DTSTART;TZID=America/Los_Angeles:20250907T110000
-DTEND;TZID=America/Los_Angeles:20250907T120000
-UID:checkout-house-3-2025-09-07-Vrbo@cleaning-sync
-CATEGORIES:Horace greeley
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Horace greeley (Vrbo) - Reserved - Sarah (09/26/2025 - 09/28/2025)
-DTSTART;VALUE=DATE:20250926
-DTEND;VALUE=DATE:20250928
-UID:stay-house-3-2025-09-26-Vrbo@cleaning-sync
-CATEGORIES:Horace greeley
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Horace greeley - CHECK-IN 3:00 PM (Vrbo)
-DTSTART;TZID=America/Los_Angeles:20250926T150000
-DTEND;TZID=America/Los_Angeles:20250926T160000
-UID:checkin-house-3-2025-09-26-Vrbo@cleaning-sync
-CATEGORIES:Horace greeley
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Horace greeley - CHECKOUT 11:00 AM / Cleaning (Vrbo)
-DTSTART;TZID=America/Los_Angeles:20250928T110000
-DTEND;TZID=America/Los_Angeles:20250928T120000
-UID:checkout-house-3-2025-09-28-Vrbo@cleaning-sync
-CATEGORIES:Horace greeley
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Horace greeley (Vrbo) - Reserved - Lisa (12/21/2025 - 12/27/2025)
 DTSTART;VALUE=DATE:20251221
 DTEND;VALUE=DATE:20251227
@@ -1503,10 +1284,32 @@ UID:checkin-house-3-2026-12-18-Airbnb@cleaning-sync
 CATEGORIES:Horace greeley
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Horace greeley - CHECKOUT 11:00 AM / Cleaning (Airbnb)
+SUMMARY:Horace greeley - CHECKOUT 11:00 AM / Cleaning (Airbnb) -- BACK-TO-
+ BACK\, next guest 3:00 PM
 DTSTART;TZID=America/Los_Angeles:20261223T110000
 DTEND;TZID=America/Los_Angeles:20261223T120000
 UID:checkout-house-3-2026-12-23-Airbnb@cleaning-sync
+CATEGORIES:Horace greeley
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Horace greeley (Vrbo) - Reserved - Jenny (12/23/2026 - 01/03/2027)
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20270103
+UID:stay-house-3-2026-12-23-Vrbo@cleaning-sync
+CATEGORIES:Horace greeley
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Horace greeley - CHECK-IN 3:00 PM (Vrbo)
+DTSTART;TZID=America/Los_Angeles:20261223T150000
+DTEND;TZID=America/Los_Angeles:20261223T160000
+UID:checkin-house-3-2026-12-23-Vrbo@cleaning-sync
+CATEGORIES:Horace greeley
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Horace greeley - CHECKOUT 11:00 AM / Cleaning (Vrbo)
+DTSTART;TZID=America/Los_Angeles:20270103T110000
+DTEND;TZID=America/Los_Angeles:20270103T120000
+UID:checkout-house-3-2027-01-03-Vrbo@cleaning-sync
 CATEGORIES:Horace greeley
 END:VEVENT
 BEGIN:VEVENT
