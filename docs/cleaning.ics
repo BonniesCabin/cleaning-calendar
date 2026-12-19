@@ -341,6 +341,27 @@ UID:checkout-house-1-2026-12-28-Airbnb@cleaning-sync
 CATEGORIES:Harvard
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Harvard (Vrbo) - Reserved - Jenni (12/31/2026 - 01/03/2027)
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270103
+UID:stay-house-1-2026-12-31-Vrbo@cleaning-sync
+CATEGORIES:Harvard
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Harvard - CHECK-IN 3:00 PM (Vrbo)
+DTSTART;TZID=America/Los_Angeles:20261231T150000
+DTEND;TZID=America/Los_Angeles:20261231T160000
+UID:checkin-house-1-2026-12-31-Vrbo@cleaning-sync
+CATEGORIES:Harvard
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Harvard - CHECKOUT 11:00 AM / Cleaning (Vrbo)
+DTSTART;TZID=America/Los_Angeles:20270103T110000
+DTEND;TZID=America/Los_Angeles:20270103T120000
+UID:checkout-house-1-2027-01-03-Vrbo@cleaning-sync
+CATEGORIES:Harvard
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Harvard (Airbnb) - Reserved (01/08/2027 - 01/10/2027)
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270110
@@ -628,10 +649,54 @@ UID:checkin-house-2-2026-12-24-Airbnb@cleaning-sync
 CATEGORIES:Needle peak
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Needle peak - CHECKOUT 11:00 AM / Cleaning (Airbnb)
+SUMMARY:Needle peak - CHECKOUT 11:00 AM / Cleaning (Airbnb) -- BACK-TO-BAC
+ K\, next guest 3:00 PM
 DTSTART;TZID=America/Los_Angeles:20261230T110000
 DTEND;TZID=America/Los_Angeles:20261230T120000
 UID:checkout-house-2-2026-12-30-Airbnb@cleaning-sync
+CATEGORIES:Needle peak
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Needle peak (Airbnb) - Reserved (12/30/2026 - 01/01/2027)
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20270101
+UID:stay-house-2-2026-12-30-Airbnb@cleaning-sync
+CATEGORIES:Needle peak
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Needle peak - CHECK-IN 3:00 PM (Airbnb)
+DTSTART;TZID=America/Los_Angeles:20261230T150000
+DTEND;TZID=America/Los_Angeles:20261230T160000
+UID:checkin-house-2-2026-12-30-Airbnb@cleaning-sync
+CATEGORIES:Needle peak
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Needle peak - CHECKOUT 11:00 AM / Cleaning (Airbnb)
+DTSTART;TZID=America/Los_Angeles:20270101T110000
+DTEND;TZID=America/Los_Angeles:20270101T120000
+UID:checkout-house-2-2027-01-01-Airbnb@cleaning-sync
+CATEGORIES:Needle peak
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Needle peak (Airbnb) - Reserved (12/30/2026 - 01/01/2027)
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20270101
+UID:stay-house-2-2026-12-30-Airbnb@cleaning-sync
+CATEGORIES:Needle peak
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Needle peak - CHECK-IN 3:00 PM (Airbnb)
+DTSTART;TZID=America/Los_Angeles:20261230T150000
+DTEND;TZID=America/Los_Angeles:20261230T160000
+UID:checkin-house-2-2026-12-30-Airbnb@cleaning-sync
+CATEGORIES:Needle peak
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Needle peak - CHECKOUT 11:00 AM / Cleaning (Airbnb) -- BACK-TO-BAC
+ K\, next guest 3:00 PM
+DTSTART;TZID=America/Los_Angeles:20270101T110000
+DTEND;TZID=America/Los_Angeles:20270101T120000
+UID:checkout-house-2-2027-01-01-Airbnb@cleaning-sync
 CATEGORIES:Needle peak
 END:VEVENT
 BEGIN:VEVENT
