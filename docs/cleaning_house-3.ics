@@ -259,28 +259,6 @@ UID:checkout-house-3-2026-11-29-Vrbo@cleaning-sync
 CATEGORIES:Horace greeley
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Horace greeley (Airbnb) - Reserved (12/18/2026 - 12/23/2026)
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261223
-UID:stay-house-3-2026-12-18-Airbnb@cleaning-sync
-CATEGORIES:Horace greeley
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Horace greeley - CHECK-IN 3:00 PM (Airbnb)
-DTSTART;TZID=America/Los_Angeles:20261218T150000
-DTEND;TZID=America/Los_Angeles:20261218T160000
-UID:checkin-house-3-2026-12-18-Airbnb@cleaning-sync
-CATEGORIES:Horace greeley
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Horace greeley - CHECKOUT 11:00 AM / Cleaning (Airbnb) -- BACK-TO-
- BACK\, next guest 3:00 PM
-DTSTART;TZID=America/Los_Angeles:20261223T110000
-DTEND;TZID=America/Los_Angeles:20261223T120000
-UID:checkout-house-3-2026-12-23-Airbnb@cleaning-sync
-CATEGORIES:Horace greeley
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Horace greeley (Vrbo) - Reserved - Jenny (12/23/2026 - 01/03/2027)
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20270103
