@@ -510,27 +510,6 @@ UID:checkout-house-1-2027-04-09-Vrbo@cleaning-sync
 CATEGORIES:Harvard
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Needle peak (Vrbo) - Reserved - Cameron (11/14/2025 - 11/16/2025)
-DTSTART;VALUE=DATE:20251114
-DTEND;VALUE=DATE:20251116
-UID:stay-house-2-2025-11-14-Vrbo@cleaning-sync
-CATEGORIES:Needle peak
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Needle peak - CHECK-IN 3:00 PM (Vrbo)
-DTSTART;TZID=America/Los_Angeles:20251114T150000
-DTEND;TZID=America/Los_Angeles:20251114T160000
-UID:checkin-house-2-2025-11-14-Vrbo@cleaning-sync
-CATEGORIES:Needle peak
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Needle peak - CHECKOUT 11:00 AM / Cleaning (Vrbo)
-DTSTART;TZID=America/Los_Angeles:20251116T110000
-DTEND;TZID=America/Los_Angeles:20251116T120000
-UID:checkout-house-2-2025-11-16-Vrbo@cleaning-sync
-CATEGORIES:Needle peak
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Needle peak (Vrbo) - Reserved - Louis (01/16/2026 - 01/19/2026)
 DTSTART;VALUE=DATE:20260116
 DTEND;VALUE=DATE:20260119
@@ -675,6 +654,28 @@ SUMMARY:Needle peak - CHECKOUT 11:00 AM / Cleaning (Airbnb)
 DTSTART;TZID=America/Los_Angeles:20261230T110000
 DTEND;TZID=America/Los_Angeles:20261230T120000
 UID:checkout-house-2-2026-12-30-Airbnb@cleaning-sync
+CATEGORIES:Needle peak
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Needle peak (Vrbo) - Reserved - Guy (12/31/2026 - 01/01/2027)
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+UID:stay-house-2-2026-12-31-Vrbo@cleaning-sync
+CATEGORIES:Needle peak
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Needle peak - CHECK-IN 3:00 PM (Vrbo)
+DTSTART;TZID=America/Los_Angeles:20261231T150000
+DTEND;TZID=America/Los_Angeles:20261231T160000
+UID:checkin-house-2-2026-12-31-Vrbo@cleaning-sync
+CATEGORIES:Needle peak
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Needle peak - CHECKOUT 11:00 AM / Cleaning (Vrbo) -- BACK-TO-BACK
+ \, next guest 3:00 PM
+DTSTART;TZID=America/Los_Angeles:20270101T110000
+DTEND;TZID=America/Los_Angeles:20270101T120000
+UID:checkout-house-2-2027-01-01-Vrbo@cleaning-sync
 CATEGORIES:Needle peak
 END:VEVENT
 BEGIN:VEVENT
@@ -1436,6 +1437,27 @@ SUMMARY:Horace greeley - CHECKOUT 11:00 AM / Cleaning (Airbnb)
 DTSTART;TZID=America/Los_Angeles:20270207T110000
 DTEND;TZID=America/Los_Angeles:20270207T120000
 UID:checkout-house-3-2027-02-07-Airbnb@cleaning-sync
+CATEGORIES:Horace greeley
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Horace greeley (Airbnb) - Reserved (02/12/2027 - 02/15/2027)
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270215
+UID:stay-house-3-2027-02-12-Airbnb@cleaning-sync
+CATEGORIES:Horace greeley
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Horace greeley - CHECK-IN 3:00 PM (Airbnb)
+DTSTART;TZID=America/Los_Angeles:20270212T150000
+DTEND;TZID=America/Los_Angeles:20270212T160000
+UID:checkin-house-3-2027-02-12-Airbnb@cleaning-sync
+CATEGORIES:Horace greeley
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Horace greeley - CHECKOUT 11:00 AM / Cleaning (Airbnb)
+DTSTART;TZID=America/Los_Angeles:20270215T110000
+DTEND;TZID=America/Los_Angeles:20270215T120000
+UID:checkout-house-3-2027-02-15-Airbnb@cleaning-sync
 CATEGORIES:Horace greeley
 END:VEVENT
 BEGIN:VEVENT
